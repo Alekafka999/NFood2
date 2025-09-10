@@ -1,0 +1,87 @@
+#container{
+    width: 1200px;
+    height: 500px;
+    margin: 0 auto;
+}
+
+header{
+    text-align: center;
+    width: 100%;
+}
+
+header ul{
+    display: flex;
+    justify-content: space-evenly;
+    list-style-type: none;
+    text-transform: uppercase;
+    font-size: 24px;
+    font-weight: bold;
+    color: #048abf;;
+}
+
+header a{
+    color: #048abf;
+    text-decoration: none;
+}
+
+#produtos{
+    display: grid;
+    grid-template-columns:2fr 1fr;
+    background-color: #0176C0;
+    gap: 10px;
+    justify-content: center;
+    text-align:center;
+    width: 80%;
+    heighnt: 400px;
+    margin: auto;
+
+}
+
+#products img{
+    padding: 80px;
+    
+}
+
+#products p{
+    font-size: 36px;    
+    color: #fff;
+}
+
+
+#cards{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    margin-top: 20px;
+    gap: 100px;
+}
+
+#cards div{
+    background: #6CC62F;
+    text-align: center;
+    color: #fff;
+    font-size: 24;
+    font-weight: bold;
+}
+
+#cards img{
+    width: 100%;
+}
+
+#azul{
+    background: #0176C0 !important;
+}
+
+#mapa{
+   display: grid;
+    grid-template-columns: 2fr 1fr;
+    background: #0176C0;
+    margin-top: 20px;
+    align-items: center;
+}
+
+#maps{
+     color: #000;
+    font-size: 52px;
+    font-weight: bold;
+}
+
