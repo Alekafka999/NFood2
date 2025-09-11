@@ -1,3 +1,6 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
 .card-azul {
     background: #0176C0 !important;
     color: #fff;
@@ -60,18 +63,24 @@ header a{
 }
 
 #products p{
-    font-size: 36px;    
+    display: grid;
+    font-size: 48px;    
     color: #fff;
+    text-align: left;
+    padding: 15px;
 }
-#produtos-texto a{
-    color: #6CC62F;
+#products a{
+    color: #f294a5;
     text-decoration: none;
+    font-size: 30px;
+    text-align: left;
+    padding: 150px;
 }
 
 #cards{
     display: grid;
     grid-template-columns: repeat(3,1fr);
-    gap: 50px;
+    gap: 10px;
     justify-content: center;
     text-align:center;
     width: 80%;
@@ -104,7 +113,7 @@ header a{
         }
 
 #maps {
-    color: #000;
+    color: #fff;
     font-size: 36px;
     font-weight: bold;
     text-align: center;
